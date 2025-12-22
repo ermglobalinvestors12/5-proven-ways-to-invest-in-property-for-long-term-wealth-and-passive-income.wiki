@@ -45,7 +45,11 @@ For those seeking guidance in understanding UPEIDA developments, plots options, 
 In a market full of noise, structured planning still wins. And UPEIDA is proof that disciplined development never goes out of style.
 
 **Address:-** B-101, 1st Floor, Urbtech Trade Centre, Sector -132, GB Nagar, Noida Expressway, UP-201304.
+
 **Email:-** contact@ermglobalinvestors.com
+
 **Phone no:** +91 9711199915
+
 **Website:-** https://www.ermglobalinvestors.com/
+
 Source URL:- https://medium.com/@ermglobalinvestors62/upeida-powering-the-next-industrial-growth-wave-in-uttar-pradesh-df36cba835d4?postPublishedType=initial
