@@ -1,5 +1,6 @@
+
+![UPEIDA](https://github.com/user-attachments/assets/665fdaa4-cc9e-47f8-999f-0e4079c3beee)
 Uttar Pradesh now gears into a new era of planned growth in industry, and UPEIDA stands right in the middle. Created with the express motive of 
-![UPEIDA](https://github.com/user-attachments/assets/84a052d0-6bca-4439-b971-e11e9255d853)
 developing industry along big expressways, UPEIDA shapes large-scale opportunities for growth encompassing logistics, manufacturing, and infrastructure across the state.
 With the increase in demand for **[UPEIDA plots](https://www.ermglobalinvestors.com/upeida/)** in Uttar Pradesh, logistics parks near expressways, and investment zones with good connectivity, UPEIDA is becoming an important name for long-term development planning.
 ## What Is UPEIDA and Why It Matters
