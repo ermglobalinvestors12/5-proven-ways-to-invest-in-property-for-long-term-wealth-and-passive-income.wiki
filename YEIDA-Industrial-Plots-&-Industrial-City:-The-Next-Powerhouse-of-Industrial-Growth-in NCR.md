@@ -27,7 +27,7 @@ Location is where YEIDA quietly flexes its muscle.
 * Proposed road, rail, and freight corridor integration
 For industries, this means lower logistics cost, faster movement of goods, and better supply-chain efficiency — the old-school fundamentals that still decide profits.
 
-YEIDA Industrial Plot Sizes
+## YEIDA Industrial Plot Sizes
 
 One size never fits all in the industry, and YEIDA gets that.
 Available Industrial Plot Sizes:
