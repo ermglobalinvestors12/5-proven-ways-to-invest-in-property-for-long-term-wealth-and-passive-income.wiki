@@ -9,6 +9,7 @@ Let me break it down simply. UPEIDA is the state agency that steers development 
 * Purvanchal Expressway
 * Bundelkhand Expressway
 * Gorakhpur Link Expressway
+
 The payoff in these roads doesn't just shave off travel time; they change how business flows across the state.
 ## UPEIDA Plots – What You Need to Know
 But here’s the truth about the info you came for: size, price, location, and opportunity.
@@ -22,6 +23,7 @@ But here’s the truth about the info you came for: size, price, location, and o
 * Unnao
 * Hardoi
 * Etawah
+
 These are no ordinary villages, but expressway nodes that represent plug-and-play infrastructure opportunities.
 ### Investment Sectors
 Since UPEIDA plantation sites lie along expressways accommodating commodities at a relatively faster pace, they fit well in industries, for example:
