@@ -7,11 +7,17 @@ So, the bottom line is that infrastructure development is the driving force for 
 The Yamuna Expressway has made access from Institutional Land to Greater Noida, Delhi, Agra, and further with six lanes, which is a big advantage for students, patients, professors, and employees, as they can reach Institutional Land very easily. You are not only buying land; you are investing in growth.
 ## Institutional Plots – Quick Overview
 Here’s what you need to know about the available **[institutional plots](https://www.ermglobalinvestors.com/institutional-plots/)**:
+
 **Plot Location:** YEIDA, Sectors 17A, 17B, & 22E – premier institutional sites located immediately on the Yamuna Expressway.
+
 **Plot Size:** Approximately 27,000 Sqm – giant plots which allow you to design campuses, hospital complexes, training and research facilities to your own desire.
+
 **Plot Price:** Starting from ₹14,410 per Sqm, this is quite reasonable pricing for an institutional plot and therefore aptly priced for investment.
+
 **Allotment Process:** It’s not a blind grab-and-go; this is a selection process based on interviews – for serious players only. 
+
 **Scheme Status:** At present, this is an inactive scheme, but these plots will certainly be re-assessed or re-launched as per the demand for institutional space.
+
 ## Highlights of the Institutional Land
 These projects are located along the Yamuna Expressway, close to established residential centers and upcoming industrial pockets such as the Vivo Manufacturing Plant, which is already an attraction for job seekers and working professionals.
 
